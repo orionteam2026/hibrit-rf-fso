@@ -1,0 +1,150 @@
+geometri:
+  haps_yukseklik_m: 20000
+  yer_yukseklik_m: 10
+  tepe_acisi_derece: 65
+
+fso:
+  dalga_boyu_m: 1.55e-6
+  verici_gucu_dBm: 5
+  verici_kazanc_dB: 5
+  alici_kazanc_dB: 10
+  eta: 0.8
+  gurultu_varyansi: 4.435e-28
+  zeta: 13.07
+  W0_m: 0.02
+  F0_m: .inf
+  ruzgar_m_s: 4
+  cn2_0: 1.7e-14
+  aciklik_yaricapi_m: 0.10
+  algilama_b: 2
+  bant_genisligi_Hz: 1.0e+9
+
+rf:
+  dalga_boyu_m: 0.158
+  verici_gucu_dBm: 20
+  verici_kazanc_dB: 20
+  alici_kazanc_dB: 20
+  gurultu_dBm: -97.8
+  yol_kaybi_ussu: 2.1
+  m1: 2.5
+  m2: 2.8
+  a1: 1.2
+  a2: 1.4
+
+hava:
+  zayiflama_dB_km:
+    acik: 0.43
+    pus: 3.34
+    orta_yagmur: 5.84
+    siddetli_yagmur: 9.29
+    hafif_sis: 16.67
+    orta_sis: 35.38
+  katman_kalinligi_km: 1.0
+  katman_kalinligi_tarama_km: [1.0, 2.0]
+
+zaman:
+  adim_ms: 0.1
+  uyum_suresi_ms: 1.0
+  uyum_suresi_tarama_ms: [0.1, 1.0, 10.0]
+  adim_sayisi: 200000
+
+esikler:
+  kesinti_dB: 7
+  tek_esik_tarama_dB: [5, 6, 7, 8, 9, 10]
+  alt_esik_tarama_dB: [5, 6, 7, 8, 9, 10]
+  bant_tarama_dB: [1, 2, 3, 4, 6]
+  gecis_kaybi_adim: 0
+
+dinleme:
+  fark_dB: 10
+  fark_tarama_dB: [10, 5]
+  dinleyici_rf_m: 2
+  Rs_bit_s_Hz: 1.587
+  Rs_tarama_bit_s_Hz: [0.01, 0.1, 1.587]
+  isbirlikli: true
+
+  gizlilik_payi_eps: 0.01
+  gizlilik_payi_tarama: [0.001, 0.01, 0.1, 1.0]
+
+karistirma:
+  JNR_dB: 10
+  JNR_tarama_dB: [0, 5, 10, 15, 20]
+  baslama_olasiligi: 0.0005
+  devam_olasiligi: 0.999
+  pencere_ornek: 10
+  yanlis_alarm: 0.01
+  saniye_karar_esigi: 0.10
+
+kanal_bilgisi:
+  rho: 1.0
+  rho_tarama: [1.0, 0.9, 0.5]
+  gecikme_adim: 0
+  gecikme_tarama_adim: [0, 1, 5, 10]
+
+stres_testi:
+  guclu_turbulans: {alfa: 1.9, beta: 1.0}
+
+tekrar:
+  ayar_tohumu: 1
+  dogrulama_tohumlari: [2, 3, 4, 5, 6]
+
+sistem:
+  adim_s: 1.0
+  sure_gun: 7
+  tohumlar: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+
+  gecis:
+    gunluk_sayi: 5
+    sure_dk: 10
+    sure_tarama_dk: [5, 7, 10]
+    uydu_haps_hizi_Gbps: 100
+
+  hizalama:
+    sure_s: 20
+    sure_tarama_s: [0.9, 20, 50, 100]
+    mod_gecis_kesintisi_s: 1
+    mod_gecis_tarama_s: [0, 1, 5]
+
+  yuk:
+    buyuk_TB_gun: 1.0
+    buyuk_tarama_TB_gun: [0.1, 1.0, 4.8]
+    kritik_kbps: 64
+    kritik_tarama_kbps: [1, 64, 2000]
+    kritik_azami_bekleme_s: 600
+
+  hava:
+    olasilik:
+      acik: 0.70
+      pus: 0.15
+      orta_yagmur: 0.07
+      siddetli_yagmur: 0.03
+      hafif_sis: 0.03
+      orta_sis: 0.02
+    ortalama_sure_dk:
+      acik: 180
+      pus: 60
+      orta_yagmur: 15
+      siddetli_yagmur: 5
+      hafif_sis: 420
+      orta_sis: 420
+    sure_carpani: 1.0
+    sure_carpani_tarama: [0.25, 1.0, 4.0]
+
+  tahmin:
+    dogruluk: 0.79
+    dogruluk_tarama: [0.5, 0.79, 1.0]
+    asgari_pencere_s: 60
+
+  saldiri:
+    ortalama_kapali_saat: 6
+    ortalama_acik_dk: 30
+    JNR_dB: 10
+
+  bilgi:
+    model: gercekci
+    algilama_gecikmesi_s: 1
+    algilama_gecikmesi_tarama_s: [0, 1, 5]
+    risk_agirligi: zaman
+
+  haps:
+    konum_tutma_km: 5
