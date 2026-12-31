@@ -1,0 +1,15 @@
+﻿kalem,deger,kaynak
+Eğik mesafe (km),47.32403166304997,Bithas2024
+Rytov varyansı,0.12285753241181636,Bithas2024 Denk. 10
+Fried parametresi r (m),0.12555137053981522,Bithas2024 Denk. 12
+Alıcıda huzme yarıçapı W (m),1.1676086056046944,Bithas2024
+Gamma-Gamma alfa,16.835878658370362,Bithas2024 Denk. 8
+Gamma-Gamma beta,16.202714372257848,Bithas2024 Denk. 9
+Parıltı indeksi,0.12478087803863373,1/a + 1/b + 1/(ab)
+FSO serbest uzay kaybı (dB),231.67919804225292,Bithas2024 Denk. 6
+Açıklık kazancı A0 (dB),-18.368953985787126,"Yahia2021, Shah2021"
+Açık hava kaybı (dB),1.0174666807555743,Li2024 Tablo 4
+"FSO ortalama SNR, açık hava (dB)",11.470995672786547,"Bithas2024 Denk. 6, b=2"
+RF yol kaybı (dB),136.18777200283114,Bithas2024 Tablo 1
+RF ölçek SNR (dB),21.61222799716886,Bithas2024 Tablo 1
+RF bant genişliği (MHz),41.68693834703355,N0 = -174 + 10log10(B)

@@ -1,0 +1,12 @@
+{
+  "tek_dB": 7.0,
+  "alt_dB": 7.0,
+  "ust_dB": 8.0,
+  "kaynak": "T2 taramasi, ayar seed'i 1",
+  "tek_OP": 0.008265,
+  "tek_SR": 0.07972166666666668,
+  "cift_OP": 0.009061666666666668,
+  "cift_SR": 0.05366833333333334,
+  "kural_tolerans": 1.1,
+  "uygun_yapilandirma_sayisi": 1
+}

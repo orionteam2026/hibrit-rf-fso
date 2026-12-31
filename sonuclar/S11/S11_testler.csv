@@ -1,0 +1,28 @@
+﻿dinleyici,gecikme_ms,buyuk_TB_gun,a,b,fark,kucuk,esit,buyuk,p_t,p_w
+Temel (10 dB),0.0,1.0,Önerilen,Gizliliğe göre seçim + öncelik,-0.09129616973168592,20,0,0,1.7376045133195765e-19,1.9073486328125e-06
+Temel (10 dB),0.0,1.0,Önerilen,Gizliliğe göre seçim + durdurma,0.005958069756690264,0,0,20,0.028923705698782918,1.9073486328125e-06
+Temel (10 dB),0.0,1.0,"Önerilen, gizliliğe göre hat seçimi",Önerilen,-0.0008526446455248422,20,0,0,1.7304143103625676e-15,1.9073486328125e-06
+Temel (10 dB),0.3,1.0,Önerilen,Gizliliğe göre seçim + öncelik,-0.08550753181144763,20,0,0,2.575842351901839e-22,1.9073486328125e-06
+Temel (10 dB),0.3,1.0,Önerilen,Gizliliğe göre seçim + durdurma,-0.0061933732107925825,17,0,3,0.03582734861833209,0.01531219482421875
+Temel (10 dB),0.3,1.0,"Önerilen, gizliliğe göre hat seçimi",Önerilen,0.011055920437972669,0,0,20,1.2523206047839082e-15,1.9073486328125e-06
+Optik hatta 20 dB zayıf,0.0,1.0,Önerilen,Gizliliğe göre seçim + öncelik,-0.03224722777390486,20,0,0,4.899966372152989e-10,1.9073486328125e-06
+Optik hatta 20 dB zayıf,0.0,1.0,Önerilen,Gizliliğe göre seçim + durdurma,0.005154789886911266,0,0,20,0.0572984984782444,1.9073486328125e-06
+Optik hatta 20 dB zayıf,0.0,1.0,"Önerilen, gizliliğe göre hat seçimi",Önerilen,-4.479792159143219e-05,20,0,0,1.570676158515241e-09,1.9073486328125e-06
+Optik hatta 20 dB zayıf,0.3,1.0,Önerilen,Gizliliğe göre seçim + öncelik,-0.02790231581724541,20,0,0,1.7866165525096726e-11,1.9073486328125e-06
+Optik hatta 20 dB zayıf,0.3,1.0,Önerilen,Gizliliğe göre seçim + durdurma,0.0023570736849566182,16,0,4,0.3748215681416579,0.26109886169433594
+Optik hatta 20 dB zayıf,0.3,1.0,"Önerilen, gizliliğe göre hat seçimi",Önerilen,0.002548787325393497,0,0,20,3.7151380614367103e-09,1.9073486328125e-06
+Optik hat dinlenemez,0.0,1.0,Önerilen,Gizliliğe göre seçim + öncelik,-0.031539623568334216,20,0,0,6.8704995935515e-10,1.9073486328125e-06
+Optik hat dinlenemez,0.0,1.0,Önerilen,Gizliliğe göre seçim + durdurma,0.005169327606417327,0,0,20,0.05668437636794287,1.9073486328125e-06
+Optik hat dinlenemez,0.0,1.0,"Önerilen, gizliliğe göre hat seçimi",Önerilen,-5.932023395593601e-05,20,0,0,5.593009374837353e-10,1.9073486328125e-06
+Optik hat dinlenemez,0.3,1.0,Önerilen,Gizliliğe göre seçim + öncelik,-0.02369347566340026,20,0,0,4.644678363426867e-10,1.9073486328125e-06
+Optik hat dinlenemez,0.3,1.0,Önerilen,Gizliliğe göre seçim + durdurma,0.005396036445521842,4,0,16,0.0458865440584947,0.001689910888671875
+Optik hat dinlenemez,0.3,1.0,"Önerilen, gizliliğe göre hat seçimi",Önerilen,-0.0004901630636370282,15,0,5,0.012382433299826112,0.021484375
+Güçlü (5 dB),0.0,1.0,Önerilen,Gizliliğe göre seçim + öncelik,-0.3730111715751904,20,0,0,5.076564120403189e-30,1.9073486328125e-06
+Güçlü (5 dB),0.0,1.0,Önerilen,Gizliliğe göre seçim + durdurma,0.005895409796171924,0,0,20,0.030351426239046297,1.9073486328125e-06
+Güçlü (5 dB),0.0,1.0,"Önerilen, gizliliğe göre hat seçimi",Önerilen,-0.0007950366301423225,20,0,0,2.1854391637473027e-15,1.9073486328125e-06
+Güçlü (5 dB),0.3,1.0,Önerilen,Gizliliğe göre seçim + öncelik,-0.29976318017391457,20,0,0,2.5830337009420645e-28,1.9073486328125e-06
+Güçlü (5 dB),0.3,1.0,Önerilen,Gizliliğe göre seçim + durdurma,-0.003631012974072587,16,0,4,0.17111976299768217,0.01923370361328125
+Güçlü (5 dB),0.3,1.0,"Önerilen, gizliliğe göre hat seçimi",Önerilen,0.008248660901128843,0,0,20,3.875578687080873e-15,1.9073486328125e-06
+Temel (10 dB),0.3,4.8,Önerilen,Gizliliğe göre seçim + öncelik,-0.08550753181144763,20,0,0,2.575842351901839e-22,1.9073486328125e-06
+Temel (10 dB),0.3,4.8,Önerilen,Gizliliğe göre seçim + durdurma,-0.0061933732107925825,17,0,3,0.03582734861833209,0.01531219482421875
+Temel (10 dB),0.3,4.8,"Önerilen, gizliliğe göre hat seçimi",Önerilen,0.011055920437972669,0,0,20,1.2523206047839082e-15,1.9073486328125e-06

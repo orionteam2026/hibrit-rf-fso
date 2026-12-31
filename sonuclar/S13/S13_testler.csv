@@ -1,0 +1,7 @@
+﻿pay_dB,olcut,a,b,fark,kucuk,esit,buyuk,p_t,p_w
+0,A_acikta_orani,Planlayıcısız 60 s,Planlayıcılı 600 s,1.8859232191726848e-05,3,16,1,0.592063279729013,0.875
+0,A_maks_gecikme_dk,Planlayıcısız 60 s,Planlayıcılı 600 s,-1.1383333333333332,3,13,4,0.135277474711816,0.546875
+2,A_acikta_orani,Planlayıcısız 60 s,Planlayıcılı 600 s,1.9134272405212092e-05,3,16,1,0.5929735262457412,0.875
+2,A_maks_gecikme_dk,Planlayıcısız 60 s,Planlayıcılı 600 s,-1.1516666666666668,3,13,4,0.1301052264055638,0.546875
+5,A_acikta_orani,Planlayıcısız 60 s,Planlayıcılı 600 s,0.007275479050738054,1,4,15,0.004179195473244993,6.103515625e-05
+5,A_maks_gecikme_dk,Planlayıcısız 60 s,Planlayıcılı 600 s,-1.8683333333333334,15,2,3,0.015943654859775527,0.009554371794821926

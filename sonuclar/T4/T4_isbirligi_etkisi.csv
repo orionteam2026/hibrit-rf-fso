@@ -1,0 +1,17 @@
+﻿isbirlikli,fark_dB,hava,karistirma,SOP_Rs1.587
+True,10,acik,False,0.12309300000000001
+True,10,acik,True,0.137119
+True,10,pus,False,0.215556
+True,10,pus,True,0.310176
+True,5,acik,False,0.482998
+True,5,acik,True,0.497524
+True,5,pus,False,0.428782
+True,5,pus,True,0.514035
+False,10,acik,False,0.123062
+False,10,acik,True,0.137098
+False,10,pus,False,0.21545999999999998
+False,10,pus,True,0.310111
+False,5,acik,False,0.482998
+False,5,acik,True,0.497524
+False,5,pus,False,0.42877200000000004
+False,5,pus,True,0.514025

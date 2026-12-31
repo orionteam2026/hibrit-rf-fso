@@ -1,0 +1,7 @@
+﻿test,deger,gecti
+"FSO CDF - Bithas Denk. 5, en büyük fark",0.000923118424573599,True
+"RF CDF - Bithas Denk. 15, en büyük fark",0.0007369701349931312,True
+"FSO CDF, güçlü türbülans, en büyük fark",0.001246159520629786,True
+İlişkili örneklerde FSO CDF farkı,0.0026951856371462135,True
+Ardışık korelasyon (beklenen 0.9048),0.9044864382055475,True
+Dedektör yanlış alarm (hedef 0.01),0.00996,True
